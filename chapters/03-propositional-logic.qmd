@@ -420,7 +420,7 @@ Thus, we are justified in treating these conditions as constituting a set of sem
 {{< include /exercises/no-parens.qmd >}}
 :::
 
-:::{#exr-polish .exericse}
+:::{#exr-polish .exercise}
 {{< include /exercises/polish.qmd >}}
 :::
 
