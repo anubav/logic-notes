@@ -910,8 +910,8 @@ $\ph\conj\psi\provesp\neg(\neg\ph\disj\neg\psi)$
     13. \neg(\neg\varphi\vee\neg\psi)           [$\neg$+: 11, 12]
 :::
 
-:::{#exr-proofs-in-p .exercise}
-{{< include /exercises/proofs-in-p.qmd >}}
+:::{#exr-proofs-in-P .exercise}
+{{< include /exercises/proofs-in-P.qmd >}}
 :::
 
 ### The Negation-Conditional Fragment of $\p$
