@@ -916,7 +916,7 @@ $\ph\conj\psi\provesp\neg(\neg\ph\disj\neg\psi)$
 
 ### The Negation-Conditional Fragment of $\p$
 
-As we noted earlier, from a semantic point of view, we can omit from the language $\Lp$ all the propositional connectives apart from the negation operator ($\neg$) and the conditional operator ($\imp$), without any loss of expressive power.
+As we noted earlier, from a semantic point of view we can omit from the language $\Lp$ all the propositional connectives apart from the negation operator ($\neg$) and the conditional operator ($\imp$), without any loss of expressive power.
 We now observe, in similar fashion, that all the rules of inference of $\p$ excepting those that involve these two connectives can likewise be omitted from the system without any loss of deductive power.
 
 Let $\Lp^-$ be the language whose alphabet consists of all the atoms, the left and right parenthesis symbols, and the propositional connectives $\neg$ and $\imp$.
