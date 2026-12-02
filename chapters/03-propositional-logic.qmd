@@ -36,7 +36,7 @@ We begin by defining a formal language for propositional logic, which we will re
 The alphabet for the language consists, first, of an infinite number of symbols:
 
 $$
-  \p_1,\p_2,\ldots,\p_n,\ldots
+  \p_1,\p_2,\ldots,\p_n,\ldots 
 $$
 
 We refer to these symbols as atoms.
