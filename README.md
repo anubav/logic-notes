@@ -1,6 +1,40 @@
-Master source for the *Introduction to Logic* course notes. This is the
-single, portable source of truth: section-specific course websites are
-generated from this repo by `coursecraft`, not edited here directly.
+Master source files for the course notes used in the *Logic* sequence offered by the [Department of Philosophy](https://philosophy.uchicago.edu) at the [University of Chicago](https://www.uchicago.edu). The main branch of this repo contains an always up-to-date, portable version of the notes. Section-specific course sites
+can be generated from this repo using the [coursecraft](https://github.com/anubav/coursecraft) utilities.
+
+## Reading  
+
+The course notes are written in the extended [Pandoc](https://pandoc.org/MANUAL.html#pandocs-markdown) markdown syntax (with a few additional custom extensions) used by the open-source technical publishing system, [Quarto](https://quarto.org). Once Quarto has been [installed](https://quarto.org/docs/get-started/) on your system, the quickest way to render the course notes is to clone this repository and run the quarto command `preview`:
+
+```
+git clone https://github.com/anubav/logic-notes.git
+cd logic-notes
+quarto preview
+```
+
+Alternatively, you can render the notes and open the resulting static site using the command:
+
+```
+quarto render && open _book/index.html
+```
+The resulting site contains a complete and up-to-date version of the course notes. The notes can be navigated using the global and local content listings appearing in the left and right sidebars, respectively.  
+
+### Solutions to Exercises
+
+While the course notes includes several numbered exercises, solutions to these exercises are not included in this repository. A partial collection of solutions to selected exercises exists in a separate, private repository (primarily for the benefit of course instructors and students engaged in self-study). To request the repo url and access to this repository, please contact the [course administrators](mailto:anubav@uchicago.edu). Once access to this repository has been granted, solutions can be rendered by cloning the repo into the logic-notes directory and rendering the notes using the instructor render-profile:
+
+``` 
+cd logic-notes
+git clone <logic-solutions repo url> solutions
+quarto preview --profile instructor
+```
+
+Or:
+
+```
+quarto preview --profile instructor && open _book/index.html
+```
+
+The resulting site will include an additional appendix titled 'Solutions to Selected Exercises', where the solutions can be found.
 
 ## Editing
 
