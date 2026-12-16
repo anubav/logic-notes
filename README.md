@@ -3,6 +3,8 @@ can be generated from this repo using the [coursecraft](https://github.com/anuba
 
 ## Reading  
 
+> **Note:** The following instructions assume familiarity with basic git commands. If you're new to git and source control, see [GitHub's quickstart guide](https://docs.github.com/en/get-started/quickstart).
+
 The course notes are written in the extended [Pandoc](https://pandoc.org/MANUAL.html#pandocs-markdown) markdown syntax (with a few additional custom extensions) used by the open-source technical publishing system, [Quarto](https://quarto.org). Once Quarto has been [installed](https://quarto.org/docs/get-started/) on your system, the quickest way to render the course notes is to clone this repository and run the quarto command `preview`:
 
 ```
@@ -41,8 +43,6 @@ The resulting site will include an additional appendix titled 'Solutions to Sele
 It is our hope that these course notes will undergo continual improvement through an ongoing collaborative process of revision. We therefore encourage all users to make any corrections, edits, or updates to the notes that improve the content of the material. For quality control, pull requests into the main branch must be approved by course administrators or other authorized users and a pull request will fail a CI check if any tracked file is not correctly formatted. 
 
 It is strongly recommended that all editors use the [Visual Studio Code](https://code.visualstudio.com) editor and that edits be made in accordance with the following workflow:
-
-> **Note:** The following steps assume familiarity with basic git commands. If you're new to git and source control, see [GitHub's quickstart guide](https://docs.github.com/en/get-started/quickstart).
 
 ### One-Time Initial Setup
 
