@@ -12,9 +12,9 @@ crossref:
 ## Introduction {#sec-syllogistic-logic-introduction}
 
 It is impossible to overstate the influence of Aristotle's theory of the syllogism on the study of formal logic.
-Not only did it mark the first significant contribution to the field, but it was the starting point for nearly all subsequent investigations into logic for over two millenia.[^aristotle]  Indeed, throughout much of the history of logic---and even still today, albeit only colloquially---the phrases 'valid argument' and 'syllogism' were treated as synonymous.
+Not only did it mark the first significant contribution to the field, but it was the starting point for nearly all subsequent investigations into logic for well over two millenia.[^aristotle]  Indeed, throughout much of the history of logic---and even still today, if only colloquially---the phrases 'valid argument' and 'syllogism' were treated as synonymous.
 
-The core of Aristotle's logic is presented in the opening chapters of his _Prior Analytics_, written around 350 BCE.[^prior-analytics] There, Aristotle develops a system of logic designed to capture the inferential relations that obtain between propositions of the following form:
+The core of Aristotle's theory of the syllogism is presented in the opening chapters of his _Prior Analytics_, written around 350 BCE.[^prior-analytics] There, Aristotle develops a system of logic designed to capture the inferential relations that obtain between propositions of the following form:
 
 [^aristotle]: Immanuel Kant pronounced, in the preface to the 1787 second edition of his _Critique of Pure Reason_, that "since the time of Aristotle, [logic] has not had to go a single step backwards, unless we count the abolition of a few dispensible subtleties or the more distinct determination of its presentation...
 What is further remarkable about logic is that until now it has also been unable to take a single step forward, and therefore seems to all appearance to be finished and complete" (@Kant1999-pr, p. 106).
@@ -56,7 +56,7 @@ $$
 \cop{A}{B}
 $$
 where $A$ and $B$ are terms and $\ast$ is a copula.
-We refer to the sentences of $\Ls$ as _categorical_ sentences.[^categorical] In the categorical sentence $\cop{A}{B}$, the term $A$ is referred to as the _subject_ of the sentence and $B$ as its _predicate_.[^term-order]
+We sometimes refer to the sentences of $\Ls$ as _categorical_ sentences.[^categorical] In the categorical sentence $\cop{A}{B}$, the term $A$ is referred to as the _subject_ of the sentence and $B$ as its _predicate_.[^term-order]
 :::
 
 [^categorical]: While this is not Aristotle's own terminology, the description of the sentences of his syllogistic as 'categorical' was standard in antiquity (see @Malink2013-kc, p. 24).
@@ -77,7 +77,7 @@ To form sentences, the two terms in this order were connected by copular phrases
 
 ### Extensional Semantics
 
-It remains a matter of some dispute as to the correct interpretation of the categorical sentences dealt with in Aristotle's logic.[^dictum-de-omni] However, one prominent reading of these sentences renders them as follows:
+It remains a matter of scholarly dispute as to the correct interpretation of the categorical sentences dealt with in Aristotle's logic.[^dictum-de-omni] However, one prominent reading of these sentences renders them as follows:
 
 $$
 \begin{align*}
@@ -96,10 +96,10 @@ Our semantics for the language $\Ls$ will adopt this reading of the sentences.
 One such explicit remark is the passage that scholars now refer to as the _dictum de omni et nullo_, in which Aristotle appears to state truth conditions for universal affirmative propositions (and, by analogy, universal negative ones).
 The passage states: "We use the expression 'predicated of every' when none of the subject can be taken of which the other term cannot be said, and we use 'predicated of none' likewise" (_Prior Analytics_, 24b28--30).
 
-The non-logical elements of the syntax are the terms.
+In formulating a semantics for the language, we will take the non-logical elements of the syntax to be the terms.
 Recall that this means that the semantic values of the terms will vary from one interpretation of the language to the next.
 What are the possible semantic values assigned to the terms on a given interpretation?
-While it is again a matter for scholarly debate as to Aristotle's own intended interpretation of the terms, here we adopt the conventional approach of interpreting the terms 'extensionally'.
+While it is again a matter for scholarly debate as to Aristotle's own intended interpretation, here we adopt the conventional approach of interpreting the terms 'extensionally'.
 The extension of a common noun phrase is the set of all individual objects denoted by that phrase.
 So, for example, the extension of the term 'cat' is the set of all cats, the extension of 'cold-blooded' the set of all cold-blooded creatures.[^intension] Thus, in an extensional semantics, a term will be interpreted as a set of objects, the members of which are all and only those objects denoted by the term.
 
@@ -107,7 +107,7 @@ So, for example, the extension of the term 'cat' is the set of all cats, the ext
 Thus, for example, while 'human' and 'featherless biped' have the same extension since every human is a featherless biped and vice versa, they have different intensions since the two phrases differ in meaning.
 For a more detailed discussion of the distinction between extension and intension, see @Carnap1988-nm, ch. 1.
 
-But what exactly do we mean by an _object_?
+What exactly do we mean by an _object_?
 For semantics purposes, we need not specify what an object is.
 An object is simply a member of a certain set which serves as the background domain for our interpretations.
 It is customary to allow this domain of objects to vary, and to thus serve as a contextual parameter in our semantics.
@@ -167,17 +167,64 @@ $$
 where $A$, $B$, and $C$ are any terms.
 To show that this argument is valid, we must confirm that, for every model, if the premises are all true, so too is the conclusion.
 Let $\M=(\W,\si)$ be a model such that $val^\M(\some{A}{B})=val^\M(\all{B}{C})=\true$.
-By our semantic rule for particular affirmative sentences, $val^\M(\some{A}{B})=\true$ iff $\si(A)\inter\si(B)\neq\emptyset$, and so, in this case, there exists some object $x\in\W$, such that $x\in\si(A)$ and $x\in\si(B)$.
+By our semantic rule for particular affirmative sentences, $val^\M(\some{A}{B})=\true$ iff $\si(A)\inter\si(B)\neq\emptyset$, and so, in this case, there exists some object $a\in\W$, such that $a\in\si(A)$ and $a\in\si(B)$.
 Now, by our semantic rule for universal affirmative sentences, $val^\M(\all{B}{C})=\true$ iff $\si(B)\subset\si(C)$.
-But this means that, for all $y\in \W$, if $y\in \si(B)$, then $y\in\si(C)$.
-In particular, this is true of $x$.
-So, $x\in \si(C)$.
-But then $\si(B)\inter\si(C)\neq \emptyset$ and so $val^\M(\some{A}{C})=\true$.
+This means that, for all $x\in \W$, if $x\in \si(B)$, then $x\in\si(C)$.
+In particular, this is true of $a$.
+So, $a\in \si(C)$.
+But since $a\in\si(A)$, it follows that $\si(A)\inter\si(C)\neq \emptyset$ and so $val^\M(\some{A}{C})=\true$.
 Hence, the argument is valid, i.e.:
 $$
 \some{A}{B}, \all{B}{C}\models\some{A}{C}
 $$
-Aristotle referred to valid argument forms such as this as _syllogisms_.
+Aristotle referred to valid argument forms such as this as _syllogisms_ (see @exr-syllogistic-figures below).
+
+Now, let's consider an invalid argument:
+
+$$
+\no{A}{B},
+\all{B}{C}\not\models \no{A}{C}
+$$
+
+To show that this argument is invalid it suffices to identify a counterexample, that is, a model in which the premises are true but the conclusion is false.
+Let $a$, $b$, and $c$ be any three distinct objects in $\W$, and let $\si$ be an interpretation satisfying:
+
+$$
+\si(A) = \{a, b\}
+$$
+
+$$
+\si(B) = \{c\}
+$$
+
+$$
+\si(C) = \{b, c\}
+$$
+
+It is easy to verify that on the model $\M=(\W,\si)$, the premises of the argument are true and its conclusion is false:
+
+$$
+\si(A)\inter\si(B) = \{a, b\}\inter\{c\} = \emptyset \hspace{3mm}\Rightarrow\hspace{3mm}
+val^\M(\no{A}{B}) = \true
+$$
+
+$$
+\si(B) = \{c\} \subset \{b,c\} = \si(C) \hspace{3mm}\Rightarrow\hspace{3mm}
+val^\M(\all{B}{C}) = \true
+$$
+
+$$
+\si(A)\inter\si(C) = \{a, b\}\inter\{b, c\} \neq \emptyset \hspace{3mm}\Rightarrow\hspace{3mm}
+val^\M(\no{A}{C}) = \false
+$$
+
+We can visually represent this counterexample as follows:
+
+![](/static/images/syllogism-counterexample.svg){width=450 fig-align="center" fig-alt="Syllogistic counterexample"}
+
+:::{#exr-syllogisms-validity .exercise}
+{{< include /exercises/syllogisms-validity.qmd >}}
+:::
 
 :::{#exr-syllogistic-figures .exercise}
 {{< include /exercises/syllogistic-figures.qmd >}}
@@ -259,8 +306,8 @@ $$
 \some{A}{B}, \all{B}{C}\proves\some{A}{C}
 $$
 To enable the proof of such arguments, we could strengthen the system $\S$ by adding to it additional rules of inference.
-Perhaps surprisingly, however, this is not the primary approach adopted by Aristotle.
-To prove such arguments, Aristotle instead employs a new method of proof which he have not yet considered, the method of _reductio ad absurdum_ or proof by contradiction.
+Interestingly, however, this is not the primary approach adopted by Aristotle.
+To prove such arguments, Aristotle instead employs a new method of proof of a kind we have not yet considered, the method of _reductio ad absurdum_ or proof by contradiction.
 To formalize proofs by contradiction, we have to revisit our original definition of a proof system and expand it so as to accommodate what we shall refer to as 'hypothetical' methods of proof.
 
 ### Hypothetical Methods of Proof
@@ -286,7 +333,7 @@ For any categorical sentence $\ph$, we write $\neg\ph$ for the contradictory of 
 
 Note that the symbol '$\neg$' is not in the alphabet of the language $\Ls$.
 We introduce it here as a  metalinguistic device for referring to one sentence by means of another.
-Thus, for example, $\neg\some{A}{B}$ is not a new sentence of the language $\Ls$.
+Thus, $\neg\some{A}{B}$ is not a new sentence of the language $\Ls$.
 It is simply another name for the sentence $\no{A}{B}$.
 
 Appealing to the notion of the contradictory of a sentence, we can describe the method of proof by contradiction as follows: (1) first, posit, as a hypothesis, a sentence $\ph$; (2) next, derive from this hypothesis, together with the premises, a contradictory pair of sentences of the form $\psi$ and $\neg\psi$; (3) finally, having done so, discharge the hypothesis, and conclude that the premises entail the contradictory of the hypothesis, $\neg\ph$.
@@ -313,7 +360,7 @@ Consequently, there is no way of indicating that the hypothesis $\all{C}{B}$ is 
 The most straightforward way of indicating this would be to state explicitly, in each line of the proof, the sentences which are being presupposed at that specific stage of the reasoning.
 Proofs would then not be sequences of sentences, but rather sequences of sentences each of which is asserted with respect to a given set of hypotheses.
 
-A natural way to model such proofs is as a sequence of arguments, where the premises of the argument appearing in this sequence indicate the hypotheses in effect at that stage of the reasoning.
+A natural way to model such proofs is as a sequence of _arguments_, where the premises of the argument appearing in this sequence indicate the hypotheses in effect at that stage of the reasoning.
 On this modeling, the above proof by contradiction can be rewritten as follows:
 
 :::{.lproof}
@@ -475,7 +522,7 @@ What we would like to be able to do is repeat or  'reiterate' the sentence $\som
     10. \Gamma \vdash C\textrm{\textbf{o}}D      [Contradiction: 8, 9]
 :::
 
-What justifies us in reiterating already established sentences in the context of new subproofs is the fact that the system $\S$ is monotonic, that is, if $\Ga\provess\ph$, then $\Ga,\De\provess\ph$ (see Exercise @exr-S-monotonicity).
+What justifies us in reiterating already established sentences in the context of new subproofs is the fact that the system $\S$ is monotonic, that is, if $\Ga\provess\ph$, then $\Ga,\De\provess\ph$ (see @exr-S-monotonicity).
 We can thus treat reiteration as a derived rule of inference.
 
 One commonly used notation for giving more streamlined representations of proofs involving hypothetical methods of reasoning is referred to as Fitch notation.[^fitch] As with the simple direct proofs discussed in Chapter 1, Fitch-style proofs are displayed as sequences of sentences rather than arguments.
@@ -524,7 +571,7 @@ The alternative version of the proof, in which the conclusion of the first proof
 {{< include /inserts/examples/smiley/relevance.qmd >}}
 :::
 
-## The Extensional Soundness and Completeness of $\s$ {#sec-syllogistic-logic-the-extensional-soundness-and-completeness-of}
+## The Soundness and Completeness of $\s$ {#sec-syllogistic-logic-the-extensional-soundness-and-completeness-of}
 
 ### The Soundness of $\s$
 
@@ -615,7 +662,7 @@ Our reformulation of this theorem will be in terms of two new notions: satisfiab
 
 Let $\Gamma$ be any set of categorical sentences.
 We say that $\Gamma$ is _satisfiable_ iff there exists a model $\mathcal{M}=(\W,\si)$ of $\Ls$, such that $val^\mathcal{M}(\ph)=\true$, for all $\ph\in\Gamma$.
-We say that $\Gamma$ is _unsatisfiable_ if it is not satisfiable.
+We say that $\Gamma$ is unsatisfiable if it is not satisfiable.
 
 :::
 
@@ -623,7 +670,7 @@ We say that $\Gamma$ is _unsatisfiable_ if it is not satisfiable.
 
 Let $\Gamma$ be any set of categorical sentences.
 We say that $\Gamma$ is _consistent_ iff there is no sentence $\ph$, such that $\Gamma\provess \ph$, and $\Gamma\provess\neg\ph$.
-We say that $\Gamma$ is _inconsistent_ if it is not consistent.
+We say that $\Gamma$ is inconsistent if it is not consistent.
 
 :::
 

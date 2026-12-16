@@ -13,48 +13,48 @@ crossref:
 
 ### In What Sense is Logic Mathematical?
 
-_Logic_, in the most general sense of the term, refers to the study of the norms that govern the activity of reasoning.
+Logic, in the most general sense of the term, refers to the study of the norms that govern the activity of _reasoning_.
 In this sense, logic concerns not only the sort of reasoning expressed in mathematical proofs but also such reasoning as underwrites a statistical inference or the confirmation of a scientific theory.
 If we further countenance informal methods of reasoning, the scope of logic grows wider still, comprehending such rhetorical forms of argumentation as one might encounter in a philosophy text or a newspaper editorial and even those vague heuristics and patterns of inference summarized by the phrase "common sense".
 Given such a wide scope of application, any introduction to logic must begin with a suitably delimited statement of its intended subject matter.
-
 Notwithstanding the generic title of this course, the topic of our inquiry can more aptly be termed _deductive_ logic, or, to use a less technical term, _mathematical_ logic.
 What exactly is meant by this phrase?
+
 The most obvious function of the qualifier 'mathematical' when prefixed to the term logic is to restrict the subject matter of the inquiry to the particular sort of reasoning that is done in mathematics.
 Mathematical logic, in this sense of the phrase, is exclusively concerned with reasoning of the sort which ensures that the truth of a conclusion follows from various assumptions in just the way that the truth of a theorem in geometry follows from more basic claims, or axioms, characterizing elementary geometrical notions such as points, lines, planes, and the like.
-In fact, it turns out that the systems of logic that we will examine in this course are remarkably well-suited to the study of such reasoning.
+It turns out that the systems of logic that we will examine in this course are remarkably well-suited to the study of such reasoning.
 Indeed, among the many impressive achievements of the landmark investigations into the foundations of mathematics conducted in the first half of the 20th century was the discovery that a single system of what shall later be introduced as first-order quantificational logic, involving only a handful of axiom schemas, is sufficient to comprehend all but a small fraction of the proofs that have ever been given in mathematics!
 
-There is, however, a second sense of the phrase 'mathematical logic' that will be equally relevant for our purposes.
-In this alternative sense, the phrase 'mathematical' functions as an adverbial modifier, indicating something about the methodology by which the study of logic is to be pursued rather than delimiting its material.
+There is, in addition, a second sense of the phrase 'mathematical logic' that will be relevant for our purposes.
+In this sense, the phrase 'mathematical' functions as an adverbial modifier, indicating something about the methodology by which the study of logic is to be pursued rather than delimiting its subject matter.
 Specifically, it implies that the methods to be employed in this study are themselves mathematical in nature.
-Thus, just as mathematical psychology does not refer to the psychological study of mathematicians but instead to the deploy of mathematical techniques to investigate formal models of psychological processes, mathematical logic, in this latter sense of the phrase, does not refer to the study of such reasoning as is done by mathematicians but instead to the study of logic _done mathematically_.
+Thus, just as mathematical psychology does not refer to the psychological study of mathematicians but instead to the deploy of mathematical techniques to investigate formal models of psychological processes, mathematical logic, in this latter sense, does not refer to the study of such reasoning as is done by mathematicians but instead to the study of logic _done mathematically_.
 In line with this approach, the systems of logic that we will consider in this course will themselves be represented as mathematically well-defined structures, and the claims that we will make about these systems will be established using standard mathematical techniques.
 
-"Logic", as the phrase will be used in this course, is to be understood as mathematical in both of the above senses of the term.
-In fact, it is this duality of meaning which endows the subject not only with its peculiar charm, but also with no small part of its philosophical value.
+Logic, as the term will be used in this course, is to be understood as mathematical in _both_ of the above senses.
+It is this duality of meaning which endows the subject not only with its peculiar charm, but also with no small part of its philosophical value.
 For, if logic is concerned to study the sort of reasoning done in mathematics and if, at the same time, it is itself just a branch of mathematics, then one may meaningfully ask what follows when the claims established in the study of logic are applied to itself.
 The answer, as it turns out, is quite a lot!
 The essentially self-reflective nature of logic is what allows for the precise formulation of such provocative theses as "arithmetical truth cannot be defined arithmetically", and "if a computer can simulate all of our mathematical reasonings, then, in principle, we cannot fully grasp how it works".
 
-In order to reflect seriously on the philosophical import of such claims, one must first understand what exactly they mean.
-And, for this, we require a thorough understanding of the basic concepts of logic.
+Of course, in order to reflect seriously on the philosophical import of such claims, one must first understand what they mean.
+For this, we require a thorough understanding of the basic concepts of logic.
 Let us begin, then, by considering in more detail how the study of logic can be made mathematical.
 
 ### Making Logic Mathematical
 
 Logic seeks to investigate the norms that govern the activity of _reasoning_.
-An act of reasoning proceeds from certain claims that one takes to be true.
+When one reasons, one proceeds from certain claims that one takes to be true.
 One then applies to these claims some prescribed set of rules or rational methodology, in accordance with which one is led to infer that something else is true.
 
-Logic, then, is concerned to investigate the general conditions under which reasoning leads to good---or, to use the logician's preferred approbative, _valid_---inferences.
+Logic, then, is concerned to investigate the general conditions under which reasoning produces good---or, to use the logician's preferred approbative, _valid_---inferences.
 It is thus concerned with questions of the following form:
 
 1. Is a given method of reasoning such as to result in only valid inferences or, by employing that method, can one sometimes be led to draw invalid inferences as well?
 
 2. Are there some valid inferences in a given domain which, in principle, cannot result from applying a given method of reasoning, or are all such inferences invalid?
 
-To render such questions mathematically precise, the following tasks must first be performed:
+To render such questions mathematically precise, the following tasks must be performed:
 
 1. Inferences must be represented as mathematical objects.
 
@@ -69,20 +69,76 @@ In the remainder of this chapter, we take up each of these three tasks in turn.
 
 In psychological terms, an inference can be characterized as a rational transition in thought.
 We think certain thoughts and, for reason of thinking these thoughts, we are led to think something else.
-It is natural to regard the thoughts involved in an inference as non-linguistic abstractions, distinct from the specific sentences that may be used to express these thoughts in a particular language.
+It is natural to regard the thoughts involved in an inference as non-linguistic abstractions, distinct from the specific sentences that may be used to express them in any particular language.
 Thus, for example, one may wish to allow that one and the same thought, say, the thought that 'snow is white', can be expressed in German and French by the sentences 'schnee ist weiß' and 'la neige est blanche', respectively.
 Moreover, if two thinkers, one in German and one in French, were each to conclude from this that 'something is white'---'etwas ist weiß' or 'quelque chose est blanc'---then, it may well be said, that, despite their linguistic differences, both reasoners have drawn one and the same inference.
 
-Nevertheless, for the purpose of representing inferences as mathematical objects, we will disregard the intuitive difference between an inference in thought and its linguistic formulation and construe inferences as purely syntactic constructs.
+Nevertheless, for the purpose of representing inferences as mathematical objects, we will disregard the intuitive difference between an inference in thought and its linguistic formulation and construe inferences as purely _syntactic_ constructs.
 In other words, we will represent an inference by a particular collection of grammatically well-formed sentences expressed in a given language.
 
 We will refer to the syntactic objects representing inferences as _arguments_.
 An argument is a collection of sentences, one of which is distinguished as that for the sake of which the others are set forth.
 The distinguished sentence is referred to as the argument's _conclusion_ and the sentences offered in its support as the argument's _premises_.
+
+What exactly do we mean by a sentence?
+The grammatical concept of a sentence in English is that of a closed self-contained linguistic unit including at least one independent clause.
+But sentences in English, thus understood, can serve a variety of different functions.
+The four functional categories of sentences that usually appear in grammar textbooks are as follows:
+
+1. Declarative Sentences - A sentence that is used to declare or to assert something ("The class begins at noon.")
+2. Interrogative Sentences - A sentence that is used to ask a question ("When does the class begin?")
+3. Imperative Sentences - A sentence that is used to issue a command or a request.
+   ("Please arrive to class on time.")
+4. Exclamatory Sentences - A sentence that is used to express an attitude or state of mind.
+   ("What an amazing lecture!")
+
+When we give an argument, we assert things, either so as to make it clear what our reasons are for accepting a conclusion, or else to make it clear what we are accepting on the basis of those reasons.
+Thus, questions, commands, and exclamations, in so far as they do not assert anything, cannot straightforwardly appear in arguments.
+If they occur in argumentative text, they must be paraphrased into declarative form before the argument can be laid out clearly.
+For example, a text which begins with the question “Should we raise the minimum wage?”, and then goes on to answer this question in the negative is really giving an argument the conclusion of which is the declarative sentence “We should not raise the minimum wage”.
+
+Thus, only declarative sentences can serve as the premises or conclusion of an argument.
+Let us now think a bit more carefully about what a declarative sentence is.
+As a first pass, we might think to define a declarative sentence as any sentence which can be used to make a sepcific categorical claim about how the world is, or, what is actually the case.
+But what then should we make of the following sentences?
+
+$$
+\textrm{Either John or Mary was at the party.}
+$$
+
+$$
+\textrm{If the match is struck, it will light.}
+$$
+
+In a certain sense, one might think that the first of these sentences does not really make a specific claim about the world, since it fails to specify whether it was John or Mary who, in fact, attended the party.
+The same can be said of the second sentence.
+It does not state categorically what is the case, but only what _would_ be the case (namely, that the match would light), on the condition that something else is so (namely, that the match is struck).
+But, these sorts of claims should certainly be allowed to appear in arguments, as in:
+
+$$
+\frac{\textrm{Either John or Mary was at the
+party}\hspace{2mm},\hspace{2mm}\textrm{John stayed home}}{\textrm{Mary was the
+party}}
+$$
+
+or
+
+$$
+\frac{\textrm{If the match is struck, it will
+light}\hspace{2mm},\hspace{2mm}\textrm{The match did not light}}{\textrm{The
+match was not struck}}
+$$
+
+What allows these claims to figure in arguments is simply that they are the sort of claims which can be either true or false.
+For, even if a declarative sentence is non-specific or hypothetical, it remains truth-evaluable.
+Thus, it remains either true or false that either John or Mary was at the party, and, likewise, it is either true or false that if the match is struck, it will light.
+So, we may take truth-evaluability to serve as our intuitive standard of which sentences can serve as the premises or conclusion of an argument.
+
+Let us turn now to the question of what language we ought to use to formulate the truth-evaluable sentences that will comprise our arguments.
 The specific syntax in which we will formulate arguments will not be that of a natural language such as English but instead that of an artificial language devised for the express purpose of representing certain patterns of inference.
 
 We adopt this approach so as to minimize the syntactic complexity of the arguments that we consider.
-The rules determining when a sequence of symbols in the English alphabet (or a sequence of words in the English lexicon) constitute a grammatically well-formed sentence are exceedingly complex, and much of this complexity is unnecessary for capturing the differences in meaning that are relevant for assessing the validity of the particular inferences with which we will be concerned.
+The rules determining when a sequence of symbols in the English alphabet, or a sequence of words in the English lexicon, constitute a grammatically well-formed sentence are exceedingly complex, and much of this complexity is unnecessary for capturing the differences in meaning that are relevant for assessing the validity of the particular inferences with which we will be concerned.
 For example, while there may be some subtle difference in meaning between the sentences "John gave the letter to Mary" and "Mary was given the letter by John", this difference in meaning, while relevant perhaps for producing a desired literary effect, is altogether irrelevant for judging whether or not it follows from this claim that, say, "Mary was given something by someone".
 Consequently, to avoid overcomplicating the syntax, we will study such inferential relations in a language whose grammar ignores the distinction between active and passive voice constructions.
 
@@ -96,16 +152,17 @@ In each of the artificial languages that we will consider, the syntax of the lan
 Sentences, thus defined, are purely syntactic constructs.
 They are strings of symbols devoid of any meaning.
 Of course, our choice of the syntax for a language will in all cases be guided by semantic considerations.
-In other words, we will always have in mind a certain conception of how various linguistic items are to be interpreted and we will choose our syntax so as to ensure that the sentences in the language consist only of expressions which, when given such an interpretation, express meaningful claims.
+In other words, we will always have in mind a certain conception of how various linguistic items are to be interpreted and we will choose our syntax so as to ensure that the sentences in the language consist only of expressions which, when given such an interpretation, express truth-evaluable claims.
 
 We are now ready for our first official definition, that of an _argument_:
 
 ::: {#def-argument data-re="arguments?" data-flags="gi"}
 An _argument in the language $L$ _ consists of (i) a possibly empty set of sentences of $L$, whose members are referred to as the argument's _premises_; and (ii) a sentence of $L$ referred to as the argument's _conclusion_.
-We denote the argument whose premises comprise the set of sentences $\Gamma$ and whose conclusion is the sentence $\varphi$, as follows:
+We denote the argument whose premises comprise the set of sentences $\Gamma$ and whose conclusion is the sentence $\varphi$ by:
   $$
     \Gamma\proves\ph 
   $$
+
 :::
 
 For the sake of readability, when expressing arguments, we will often omit the outer braces from the premise set.
@@ -115,7 +172,7 @@ $$
  \ph_1,\ldots,\ph_n\proves\psi 
 $$
 
-More generally, if $\Ga_1,\ldots,\Ga_n$ are sets of sentences and $\ph_1,\ldots,\ph_m$ are sentences, we will write:
+More generally, if $\Ga_1,\ldots,\Ga_n$ are sets of sentences and $\ph_1,\ldots,\ph_m$ are sentences, we write:
 
 $$
 \Ga_1,\ldots,\Ga_n,\ph_1,\ldots,\ph_m\proves\psi
@@ -161,7 +218,7 @@ A _truth valuation_ of a language $L$ is any function which assigns to each of t
 We refer to the members of this set as _truth values_.
 :::
 
-To indicate that $val(\ph)=\true$, we will sometimes say that '$\ph$ is _true_ under the valuation $val$', and to indicate that $val(\ph)=\false$, that '$\ph$ is _false_ under the valuation $val$'.
+To indicate that $val(\ph)=\true$, we will sometimes say that '$\ph$ is _true_ on the valuation $val$', and to indicate that $val(\ph)=\false$, that '$\ph$ is _false_ on the valuation $val$'.
 
 What are these mysterious objects $\true$ and $\false$ which somehow manage to convey truth and falsehood to a sentence simply in virtue of their being assigned to it by a valuation?[^truth-values] Metaphysically, this may seem an interesting question, but for the purpose of giving a precise definition of argumentative validity, it doesn't really matter.
 All that matters for this purpose is that $\true$ are $\false$ are distinct items, and that these two distinct items are the only two values of truth that a sentence can be assigned.[^bivalence] They may just as well be thought of as the letters '$\true$' and '$\false$' themselves, for apart from their obvious mnemonic value any two distinct items would suffice in their place.
@@ -174,8 +231,11 @@ Innocuous as it may seem, bivalence is perhaps the most contentious principle in
 Later on in this course, we will investigate notions of validity that are based on a multivalent semantics in which sentences can be assigned one of many truth values.
 We will also consider semantics in which a sentence may be assigned no truth value at all.
 
-When we assert that an argument is valid, we will always do so relative to a certain set of truth valuations.
-That the truth of an argument's premises necessitate that of its conclusion will then correspond to the fact that for _every_ truth valuation in this set, if all the premises of the argument are true under that valuation, the conclusion is true under that valuation as well.
+We started from the claim that an argument's validity consists in the truth of its premises necessitating that of its conclusion.
+The appearance of necessity here suggests that what we have in mind is not just one, but a range of possible truth valuations.
+Accordingly, when we assert that an argument is valid, we will always do so relative to a certain set of truth valuations.
+That the truth of an argument's premises necessitate that of its conclusion will then correspond to the fact that for _every_ truth valuation in this set, if all the premises of the argument are true on that valuation, the conclusion is true on that valuation as well.
+This idea is captured by the following definition:
 
 ::: {#def-relative-validity}
 The argument
@@ -187,10 +247,11 @@ To express this, we write:
    $$
    \Ga\models_V\ph
    $$
+
 :::
 
 The symbol '$\models$' is sometimes referred to as the double turnstile, and its counterpart symbol '$\proves$' as the single turnstile.
-When expressing claims of validity, using the double turnstile, we will adopt the same conventions used to denote arguments with the single turnstile described in the paragraph which follows @def-argument.
+When expressing claims of validity, using the double turnstile, we adopt the same conventions used to denote arguments with the single turnstile described in the paragraph which follows @def-argument.
 
 It may seem that the above definition of validity is sufficiently abstract that nothing of substance can be inferred from it about which arguments are valid and which are not.
 This, however, is not so.
@@ -198,7 +259,7 @@ Already, the characterization of argumentative validity as necessary truth prese
 
 :::{#thm-semantic-structure .theorem}
 Let $V$ be any set of valuations.
-For any sentences $\ph, \psi$ and any sets of sentences $\Ga, \De$, the following claims hold:
+For any sets of sentences $\Ga, \De$ and any sentences $\ph$, $\psi$, the following claims hold:
 
 i. $\Ga,\ph\models_V\ph$
 
@@ -207,13 +268,13 @@ ii. If $\Ga\models_V\ph$, then $\Ga, \De\models_V\ph$.
 iii. If $\Ga,\ph\models_V\psi$ and $\De\models_V\ph$, then $\Ga,\De\models_V\psi$.
 
 :::{.proof} 
-i. Since $\ph\in\Ga\cup\{\ph\}$, any valuation in $V$ under which all of the sentences in $\Ga\cup\{\ph\}$ are true is one in which $\ph$ is true.
+i. Since $\ph\in\Ga\cup\{\ph\}$, any truth valuation in $V$ on which all of the sentences in $\Ga\cup\{\ph\}$ are true is one on which $\ph$ is true.
    But, this means $\Ga,\ph\models_V\ph$.
 
 ii. Suppose $\Ga\models_V\ph$ and let $val\in V$ be a truth valuation such that $val(\psi)=\true$ for all $\psi\in \Ga\cup\De$.
     Since $\Ga\subset\Ga\cup\De$ it follows that $val(\psi)=\true$ for all $\psi\in \Ga$.
     So, since $\Ga\models_V\ph$, we have $val(\ph)=\true$.
-    Hence, any valuation in $V$ under which all of the sentences in $\Ga\cup\De$ are true is one in which $\ph$ is true.
+    Hence, any valuation in $V$ on which all of the sentences in $\Ga\cup\De$ are true is one on which $\ph$ is true.
     In other words, $\Ga\cup\De\models_V\ph$.
 
 iii. Suppose that $\Ga,\ph\models_V\psi$ and $\De\models_V\ph$, and let $val\in V$ be a truth valuation such that $val(\chi)=\true$ for all $\chi\in \Ga\cup\De$.
@@ -222,7 +283,7 @@ iii. Suppose that $\Ga,\ph\models_V\psi$ and $\De\models_V\ph$, and let $val\in 
      Moreover, since $\Ga\subset \Ga\cup\De$ it follows that $val(\chi)=\true$, for all $\chi\in\Ga$.
      Hence, $val(\chi)=\true$, for all $\chi\in\Ga\cup\{\ph\}$.
      So, since $\Ga\cup\{\ph\}\models_V\psi$, $val(\psi)=\true$.
-     Hence, any valuation in $V$ under which all of the sentences in $\Ga\cup\De$ are true is one in which $\psi$ is true.
+     Hence, any valuation in $V$ on which all of the sentences in $\Ga\cup\De$ are true is one on which $\psi$ is true.
      In other words, $\Ga\cup\De\models_V\psi$.
 :::
 :::
@@ -237,8 +298,8 @@ $$
 really be counted as valid?
 
 The second claim asserts that the validity of an argument is preserved under the arbitrary addition of new premises.
-But what if the added premises are entirely irrelevant to the truth of the conclusion at hand.
-For example, should the following argument be considered valid:
+But what if the added premises are entirely irrelevant to the truth of the conclusion?
+For example, should the following argument really be considered valid:
 $$
 \textrm{Socrates is a man, Every man is mortal}, 2+2=4\proves\textrm{Socrates is mortal}
 $$
@@ -250,8 +311,17 @@ For now, we only note that they are definitively answered in the affirmative by 
 {{< include /exercises/relative-validity.qmd >}}
 :::
 
-In assessing the validity of an argument which set of truth valuations should we consider?
-A natural answer, one might think, is that we should consider _all_ possible assignments of truth and falsehood to the sentences of our language.
+When assessing the validity of an argument, which set of truth valuations should we consider?
+Before addressing this question, let's first go back to @def-relative-validity and observe that it can be formulated in the following, equivalent way: an argument $\Ga\proves\ph$ is _invalid_ with respect to the set of truth valuations $V$ if, for some truth valuation $val\in V$, the following is true: $val(\psi)=\true$, for all $\psi\in\Ga$ and $val(\ph)=\false$.
+
+It is often more intuitive to think about validity in this way.
+We invalidate an argument by finding a _counterexample_ to it.
+A counterexample is just a truth valuation in $V$ that makes the premises true and the conclusion false.
+When we enlarge the class of admissible truth valuations we make it easier to find a counterexample since there are more valuations to choose from.
+This means that fewer arguments will be valid.
+On the other hand, when we restrict the class of admissible truth valuations we make it harder to find a counterexample.
+This means that more arguments will be valid.
+In choosing $V$, then, one natural proposal is to allow it to include _all_ possible assignments of truth and falsehood to the sentences of the language.
 This, after all, would correspond to the strictest possible notion of validity---and what could be stricter than logic?
 To adopt this approach, however, will not do, for the reason indicated by the following theorem:
 
@@ -262,15 +332,15 @@ Then $\Ga\models_V \ph$ if and only if $\ph\in\Ga$.
 :::{.proof} 
 The left-to-right direction (or, the 'if' direction) of the claim follows from @thm-semantic-structure.(i).
 For the right-to-left direction (or, the 'only if' direction) of the claim, suppose that $\ph\not\in\Ga$.
-Then, since $V$ consists of all possible valuations, there exists some valuation in $V$ under which all of the sentences in $\Ga$ are true but the sentence $\ph$ is false.
+Then, since $V$ consists of all possible valuations, there exists some valuation in $V$ on which all of the sentences in $\Ga$ are true but the sentence $\ph$ is false.
 Hence, $\Ga\not\models_V\ph$.
 :::
 :::
 
 This theorem asserts that an argument is valid with respect to the set of all truth valuations of a language if and only if its conclusion appears among its premises.
-Consequently, without somehow restricting the class of admissible valuations, we are left with a trivial standard of argumentative validity in which the only valid arguments are circular ones.
-How then are we to restrict the class of admissible truth valuations in a nonarbitrary way?
-To answer this question, we must examine in more detail the specifically logical sense of necessity implicated in claims of argumentative validity.
+Consequently, without somehow restricting the class of admissible valuations, we are left with a trivial standard of argumentative validity--one according to which the only valid arguments are the circular ones.
+How then are we to restrict the class of admissible truth valuations in a non-arbitrary way?
+To answer this question, we must consider in more detail the specifically logical sense of necessity implicated in claims of argumentative validity.
 
 ### Logical Necessity
 
@@ -285,11 +355,11 @@ But, in what exact sense of 'necessity' does Socrates' mortality necessarily fol
 
 In general, when we say of a claim that it is necessarily true we assert not only that it is true but, moreover, that its truth is not a contingent, or incidental, matter.
 Its truth, in other words, is independent of certain features of the context in which it is affirmed.
-The precise sense of the modality is determined by which features of the context are deemed incidental to the truth of the claim in question.
+The precise sense of the modality is determined by which features of the context are deemed incidental.
 For example, to assert that the Sun _always_ rises in the east, is to assert not only that the Sun will rise in the east (today) but, moreover, that this claim would be true regardless of the specific day on which it is put forward.
 Hence, the sun's rising is a temporal (or, more specifically, a diurnal) necessity.
 Likewise, to assert that you are _forbidden_ from castling when your king is in check, is not only to assert that you cannot castle from some one particular arrangement of the pieces in which a check has been made, but that the same prohibition remains in force in any such scenario that may arise in a game of chess.
-Hence, the disallowance of castling out of check is a deontic necessity.[^modalities]
+Hence, the disallowance of castling out of check is a deontic, or rule-based, necessity.[^modalities]
 
 [^modalities]: The branch of logic that studies the various modalities implicated in necessity claims is called _modal_ logic.
 See Chapter ??? below.
@@ -299,7 +369,7 @@ When we say that it is necessarily the case that if the premises of the above ar
 
 (P): If 'Socrates is a man' and 'Every man is mortal' are true, then 'Socrates is mortal' is true.
 
-we further assert that (P) would be true _regardless_ of certain features of the context in which it is here affirmed.
+we further assert that (P) would be true _regardless_ of certain features of the context in which it is here being affirmed.
 What features of the context do we have it in mind to ignore as irrelevant when we describe (P) as logically necessary?
 Presumably what is meant by this is that (P) would remain true no matter who (or what) the name 'Socrates' refers to, and no matter what properties are designated by the phrases 'man' and 'mortal'.
 Thus, for example, if the name 'Socrates' were to refer to Kurt Gödel, the phrase 'man' to the property of being German, and the phrase 'mortal' to the property of being a poor logician, it would still follow from the truth of the sentences 'Socrates is a man' and 'Every man is mortal', that the sentence 'Socrates is mortal' is true.
@@ -354,12 +424,13 @@ In this case, we may also say that $\Ga$ _entails_ $\ph$, or that $\ph$ is a _lo
 
 As an illustration of @def-validity, let us consider one last time the argument:
 $$
-\textrm{\textcolor{red}{Socrates} is \textcolor{red}{a man}, Every \textcolor{red}{man} is \textcolor{red}{mortal}}\proves\textrm{\textcolor{red}{Socrates} is \textcolor{red}{mortal}}
+\textrm{\textbf{Socrates} is a \textbf{man}, Every \textbf{man} is \textbf{mortal}}\proves\textrm{\textbf{Socrates} is \textbf{mortal}}
 $$
 
-The non-logical elements of the syntax appearing in this argument have been highlighted in red.
-They include the proper name 'Socrates' as well as the common nouns 'man' and 'mortal'.
-An interpretation of the language must assign semantic values to each of these terms, but what should these semantic values be?
+The non-logical elements of the syntax appearing in this argument have been higlighted in bold-face.
+They are the proper name 'Socrates' as well as the common nouns 'man' and 'mortal'.
+An interpretation of the language must assign semantic values to each of these terms.
+What should these semantic values be?
 Let's begin with the term 'Socrates'.
 A proper name like 'Socrates' is intended to denote a particular object.
 Let $\W$ be a set comprising some domain of objects that is sufficiently comprehensive so as to include all the objects to which the proper name 'Socrates' might refer.
@@ -367,8 +438,8 @@ It could be that $\W$ is the set of all Greek philosophers, or the set of all pe
 In any case, we will take the possible semantic values of the name 'Socrates' to be given by the objects in $\W$.
 Now, for the common nouns 'man' and 'mortal'.
 These terms are intended to denote properties of the sort that can be predicated of individual objects.
-If we identify a property with the class of all and only those objects possessing said property, the possible semantic values of the common nouns 'man' and 'mortal' will then be given by subsets of the set of objects $\W$.
-An illustration of an interpretation of the terms 'Socrates', 'man', and 'mortal' is given in @fig-syllogism-interpretation.
+If we identify a property with the class of all and only those objects possessing said property, the possible semantic values of the common nouns 'man' and 'mortal' will be the subsets of the set $\W$.
+An illustration of a particular interpretation of the terms 'Socrates', 'man', and 'mortal' is given in @fig-syllogism-interpretation.
 
 :::{#fig-syllogism-interpretation}
 
@@ -392,22 +463,22 @@ $$
   val^\si(\textrm{Every }P\textrm{ is }Q) = \left\{\begin{array}{ll} \true & \textrm{if }\si(P)\subset\si(Q) \\
              \false     & \textrm{otherwise}\end{array}\right.
 $$ 
-To assess the validity of the argument in question we ask: is there a possible interpretation of the language under which both of the premises are true, but the conclusion false?
-To see that the answer to this question is no, consider any interpretation $\si$ under which both of the premises are true, i.e.:
+To assess the validity of the argument in question we ask: is there a possible interpretation of the language on which both of the premises are true, but the conclusion false?
+To see that the answer to this question is no, consider any interpretation $\si$ on which both of the premises are true, i.e.:
 $$
 val^\si(\textrm{Socrates is a man}) = val^\si(\textrm{Every man is mortal}) = \true
 $$
 
 By the above two semantic rules, it follows that both $\si(\textrm{Socrates})\in\si(\textrm{man})$ and $\si(\textrm{man})\subset\si(\textrm{mortal})$.
 But this implies that $\si(\textrm{Socrates})\in\si(\textrm{mortal})$.
-Thus, by the first of our two semantic rules, the conclusion of the argument---Socrates is mortal---is true under the interpretation $\si$ as well, i.e.:
+Thus, by the first of our two semantic rules, the conclusion of the argument---Socrates is mortal---is true on the interpretation $\si$ as well, i.e.:
 $$
 val^\si(\textrm{Socrates is mortal}) = \true
 $$
 So, the argument is valid.
-(Before moving on, pause for a moment to think about how well this proof of the argument's validity captures your informal intuition as to why the argument is valid.)
+Before moving on, pause for a moment to think about how well this proof of the argument's validity captures your informal intuition as to why the argument is valid.
 
-In addition to validity, there are a few other important semantic notions that can be defined in terms of the general notion of truth under an interpretation.
+In addition to validity, there are a few other important semantic notions that can be defined in terms of the general notion of truth on an interpretation.
 
 ::: {#def-logical-truth} 
 
@@ -432,26 +503,28 @@ To indicate that $\ph$ and $\psi$ are logically equivalent we write $\ph\equiv\p
 
 ## Proofs {#sec-argument-validity-proof-proofs}
 
-A method of reasoning is any method or procedure by which one proposes to assess the validity of an argument.
+We have, thus far, discussed how to represent arguments and what it means for an argument to be valid.
+Next, we turn to our third, and final, topic---reasoning.
+A method of reasoning is any method or procedure by means of which one assesses the validity of an argument.
 Given the definition of validity offered in the previous section, it may be thought that the most direct method of reasoning consists in evaluating the truth values of the sentences comprising that argument under all the possible interpretations of the language.
-Having done so, one can then conclude that the argument is valid just in case no interpretation is found under which all of the premises are true and the conclusion false.
+Having done so, one may then conclude that the argument is valid just in case no counterexample is found under which all of the premises are true and the conclusion false.
 
 While the correctness of this procedure follows immediately from our definition of argumentative validity, it clearly does not represent the way in which reasoning ordinarily proceeds.
-Take, for example, the arithmetical argument:
+Take, for example, the following arithmetical argument of the sort that one might encounter in a high school algebra course:
 
 $$
 x + 2y = -2, y > 1 \proves 8 < -2x
 $$
 
 When we assess this argument arithmetically, we stipulate that its validity is to be assessed relative to the ordinary semantics for arithmetic.
-This means that the numerals '1', '2' and '8' refer to the numbers 1, 2 and 8, respectively; the symbol '+' denotes the operation of addition; and the symbols '=', '<' and '>' stand for the relations of equality, being less than, and being greater than, respectively.
+This means that the numerals '1', '2' and '8' refer to the numbers 1, 2 and 8, respectively; the symbol '+' to the operation of addition; and the symbols '=', '<' and '>' to the relations of equality, being less than, and being greater than, respectively.
 These are the logical elements of the syntax appearing in the argument.
 The non-logical elements are the variables $x$ and $y$, which may stand for any numbers.
 The argument is valid just in case no matter what numbers the variables $x$ and $y$ stand for: if it is true that $x+2y=-2$ and $y>1$, then it is also true that $8<-2x$.
 
-Of course, if one were charged with the task of assessing the validity of this argument---say, in a mathematics class---one would most certainly _not_ proceed by substituting in particular numerical values for $x$ and $y$ in an effort to ascertain whether or not there exists a particular interpretation of these variables under which the premises of the argument are true and its conclusion false.
-For one, there are, infinitely many such intepretations.
-Instead, to assess this argument's validity, a more feasible approach would be to attempt to _derive_ the conclusion from the premises using the basic rules of algebra.
+Of course, if one were charged with the task of assessing the validity of this argument---say, in an algebra class---one would most certainly _not_ proceed by substituting in particular numerical values for $x$ and $y$ in an effort to ascertain whether or not there exists a particular interpretation of these variables under which the premises of the argument are true and its conclusion false.
+For one, there are, infinitely many such interpretations.
+Instead, to assess this argument's validity, a more feasible approach would be to attempt to _prove_ the conclusion from the premises using the basic rules of algebra.
 
 In the typical language in which algebraic derivations are expressed, a demonstration of this argument's validity could take the following form:
 
@@ -468,10 +541,97 @@ $$
 Multiplying both sides of this inequality by $-2$ yields $8 < - 2x$, which is the desired conclusion.
 :::
 
-Taking this example as our model, when we speak of a method of reasoning, we will henceforth have in mind methods which employ as a standard for argumentative validity the existence or non-existence of a derivation---or proof---of an argument's conclusion from its premises.
+Taking this example as our model, when we speak of a method of reasoning, we will henceforth have in mind methods which employ as a standard for argumentative validity the existence or non-existence of a _proof_ of an argument's conclusion from its premises.
 In order to make precise this idea we must begin by formulating in mathematically precise terms what we mean by a _proof_.
 
-To begin, let us reconsider the above algebraic derivation and try to express the reasoning in slightly more detail.
+Let us consider again the above algebraic derivation.
+In this proof, we start with one of the premises, namely $y > 1$.
+We then transform this premise into another sentence, $2y > 2$, by applying a certain rule of algebra, namely the rule which allows us to multiply both sides of an inequality by any positive number.
+We might transcribe this transformation as follows:
+
+:::{.lproof}
+
+    1. y > 1 [Premise]
+    2. 2\cdot y > 2 [Multiply by 2: 1]
+
+:::
+
+The note at the end of the last line indicates that we are applying the rule "Multiply by 2" to line 1.
+This rule can be formulated as follows:
+
+(Multiply by 2) For any numerical expressions $\al$ and $\be$: from $\al > \be$, it follows that $2\cdot \al > 2\cdot \be$.
+
+Note, however, that if we are strict about how we apply this rule, it doesn't quite get us what we want.
+For, if we apply the rule as stated to the sentence $y > 1$, the result is $2\cdot y>2\cdot 1$---not $2\cdot y > 2$.
+Now, of course, we all know it to be a basic fact about arithmetic that $2\cdot 1 = 2$, and so we naturally perform the requisite substitution in our head.
+But to give a more complete transcription of the reasoning here, let us be explicit and include the substition as another step in the proof:
+
+:::{.lproof}
+
+    1. y > 1 [Premise]
+    2. 2\cdot y > 2\cdot 1  [Multiply by 2: 1]
+    3. 2\cdot 1 = 2        [Arithmetic]
+    4. 2\cdot y > 2        [Substitution of Equals: 2, 3]
+
+:::
+
+Here we appeal to the basic arithmetical fact that $2\cdot 1 = 2$ in line 3 of the proof.
+A rule of substitution is then applied to lines 2 and 3 of the proof to give us line 4.
+This substitution rule can be stated as follows:
+
+(Substitution of Equals) Let $\psi$ be the result of substituting one numerical expression $\beta$ for another numerical expression $\alpha$ in the sentence $\ph$.
+Then, from $\alpha=\beta$ and $\ph$, it follows that $\psi$.
+
+While the proof is now correct, the rule Multiply by 2 seems a bit too specific.
+After all, we don't want to have to posit separate rules for every possible number that we might want to utilize as a multiplier in an algebraic proof.
+A better rule, that licenses the general sort of transformation that we have in mind, is:
+
+(Multiply by $n>0$) For any number $n$, and any numerical expressions $\al$ and $\be$: from $n > 0$ and $\al > \be$, it follows that $n\cdot \al > n\cdot \be$.
+
+To apply this more general rule in our proof, we now have to cite a further arithmetical fact, namely, that $2 > 0$.
+The proof, so far, now looks like this:
+
+:::{.lproof}
+
+    1. y > 1 [Premise]
+    2. 2 > 0 [Arithmetic]
+    3. 2\cdot y > 2\cdot 1 [Multiply by $n > 0$: 1, 2]
+    4. 2\cdot 1 = 2 [Arithmetic]
+    5. 2\cdot y > 2 [Substitution of Equals: 3, 4]
+
+:::
+
+This, of course, is only the first step of the reasoning.
+But if we continue in this way, spelling out the proof in detail, one step at a time, eventually the reasoning will terminate with the conclusion of the argument appearing as the last line of the proof.
+
+:::{.lproof}
+
+    1. y > 1 [Premise]
+    2. 2 > 0 [Arithmetic]
+    3. 2\cdot y > 2\cdot 1 [Multiply by $n > 0$: 1, 2]
+    4. 2\cdot 1 = 2 [Arithmetic]
+    5. 2\cdot y > 2 [Substitution of Equals: 3, 4]
+    ...
+    n. 8 < - 2\cdot x [Some Rule: ?, \ldots, ?]
+
+:::
+
+:::{#exr-arithmetical-proof .exercise}
+{{< include /exercises/arithmetical-proof.qmd >}}
+:::
+
+We will take this expanded arithmetical derivation as a model for the simplest sort of proofs that we will consider in the context of our formal languages.
+Later on in the course, we will consider other kinds of proofs with a more complicated structure.
+
+What is important to note about proofs such as this is that all of the claims that are asserted in the course of the reasoning fall into one of the following three categories:
+
+1. Premises of the argument (e.g., $y > 1$).
+
+2. Basic facts of arithmetic (e.g., $2>0$ or $2\cdot 1 = 2$).
+
+3. The result of applying a rule of inference to claims already established in the proof.
+
+<!-- To begin, let us reconsider the above algebraic derivation and try to express the reasoning in slightly more detail.
 In the abbreviated form of the proof given above, the algebraic rules that we appealed to were left tacit and a number of intermediate steps skipped over.
 To bring out these steps, let us, for the sake of illustration, impose strict constraints on what we are allowed to take for granted in the reasoning.
 In particular, we will assume only that:
@@ -550,9 +710,9 @@ This can be emphasized by omitting from the proof such inferential markers as 's
 :::
 
 We will take this expanded arithmetical derivation as a model for the simplest sort of proofs that we will consider in the context of our formal languages.
-Later on in the course, we will consider other kinds of proofs with a more complicated structure.
+Later on in the course, we will consider other kinds of proofs with a more complicated structure. -->
 
-We first observe that a proof of the above sort is always given relative to both a set of elementary, or axiomatic, truths, which we can freely take for granted in our reasoning, and a system of rules by which we can derive new sentences from sentences already established in the proof.
+Hence, a proof of the above sort is always given relative to both a set of elementary claims, or what we shall call _axioms_, which we can freely take for granted in our reasoning, and a system of rules by which we can derive new sentences from sentences already established in the proof.
 Taken together, these axioms and rules form what we shall call a proof system:
 
 ::: {#def-proof-system .definition} 
@@ -560,6 +720,14 @@ Taken together, these axioms and rules form what we shall call a proof system:
 A _proof system_ for a language $L$ consists of (i) a set of sentences of $L$, the members of which are referred to as _axioms_; and (ii) a set of rules of inference, each of which states that certain sentences can be inferred from others.
 
 :::
+
+Note that this definition makes reference to the notion of `a rule of inference'.
+But what exactly is a rule of inference?
+This turns out to be one of the deepest and most challenging questions of logic.
+For now, we will largely evade the question and make only one small movement in the direction of a more precise answer.
+One requirement that we will require our rules of inference to possess is that they must be computable: that is, for any given output of the rule that results from its being applied to a certain input, it must in principle be possible for a computer to check whether or not the output is indeed the correct result of applying that rule to said input.
+So, were one to 'consult God' or 'toss a coin' to determine what to write down next in a proof, one is not thereby applying a rule of inference, and so, in our sense of the term, can not be properly said to be reasoning.
+There is much more to say about the topic of rules, but for now, that will suffice.
 
 We can now define what we mean by a proof:
 
@@ -588,7 +756,7 @@ It is important to stress that this definition of proof makes no reference whats
 Concepts such as truth and falsehood, meaning, interpretation, etc., nowhere figure in our formal understanding of proof.
 Rather, a proof is a purely syntactic construct, which can be thought of as the output of an abstract calculus which operates on symbolic expressions in complete ignorance as to how they are to interpreted.
 As such, the standard of provability is, at a conceptual level, entirely distinct from that of validity.
-The former is syntactic, the latter semantic.
+The former is syntactic, while the latter is semantic.
 It will be crucial to keep this distinction in mind as we proceed.
 
 Henceforth, by a 'method of reasoning' we will simply mean a system of proof.
@@ -652,19 +820,16 @@ A proof system $\mathbf{D}$ is _complete_ if, for any set of sentences $\Gamma$ 
 
 Taken together, the soundness and completeness of a proof system means that an argument is valid if and only if its conclusion is provable in that system from its premises.
 When we have shown this, we know that the proof system codifies exactly the system of inferences validated by the intended meanings of the logical elements of the syntax.
-Thus, when we reason by giving proofs in this system, we can be sure that, in so doing, there is no principled threat of error or omission.[^Godel]
-
-[^Godel]: The existence of a sound and complete proof system for first-order quantificational logic was proven by Kurt Gödel in his doctoral dissertation of 1929.
-This is often regarded as one of the first foundational results in mathematical logic.
+Thus, when we reason by giving proofs in this system, we can be sure that, in so doing, there is no principled threat of error or omission.
 
 In upcoming chapters, we will be studying proof systems across a wide variety of syntactic and semantic contexts and we will show that these systems are both sound and complete.
 In the course of doing so, it will quickly become evident that there exists a stark asymmetry in the relative difficulty of these two tasks.
 To show that a proof system is sound is, in general, a rather easy task, but to show that it is complete is often quite difficult and requires some degree of mathematical ingenuity.
-Why this asymmetry?
+Whence this asymmetry?
 
 The soundness of a proof system $\mathbf{D}$ asserts that, for any arbitrary set of sentences $\Ga$, every sentence that is a deductive consequence of $\Ga$ in $\mathbf{D}$ is a logical consequence of $\Ga$.
 Completeness, on the other hand, asserts that every logical consequence of $\Ga$ is a deductive consequence of $\Ga$.
-The relative ease with which soundness results can be proven when compared to completeness results is owing to the fact that, unlike the set of all logical consequences of $\Ga$, that is:
+The relative ease with which soundness results can be proven when compared to completeness results is owing to the fact that, unlike the set of all logical consequences of $\Ga$, that is, the set:
 $$
 \{\ph: \Ga\models\ph\}
 $$
@@ -672,7 +837,8 @@ the set of all deductive consequences of $\Ga$:
 $$
 \{\ph: \Ga\proves_{\mathbf{D}}\ph\}
 $$
-can be given a straightforward inductive definition, as follows:
+can be given a straightforward inductive definition.
+This definition follows directly from our idea of a proof:
 
 1. If $\ph\in\Ga$, then $\Ga\proves_\mathbf{D}\ph$.
 
@@ -692,13 +858,14 @@ Appealing to the above inductive definition of this set, it suffices to show:
 
 3. If $\Ga\models\ph_i$, for $i=1,\ldots,n$, and $\psi$ follows from $\ph_1,\ldots,\ph_n$ by some rule of inference of $\mathbf{D}$, then $\Ga\models\psi$.
 
-Clause 1 is a direct consequence of our definition of validity, and so may be taken for granted---see @thm-semantic-structure.(i).
-Moreover, it suffices to establish clause 3 to show that if $\psi$ follows from $\ph_1,\ldots,\ph_n$, by some rule of inference of $\mathbf{D}$, then:
+The first claim is a direct consequence of our definition of validity, and so may be taken for granted---see @thm-semantic-structure.(i).
+Moreover, it suffices to establish the third claim to show that if $\psi$ follows from $\ph_1,\ldots,\ph_n$, by some rule of inference of $\mathbf{D}$, then:
 $$
 \ph_1,\ldots,\ph_n\models\psi
 $$
 
-For, if $\Ga\models\ph_i$, for $i=1,\ldots,n$, by repeated applications of @thm-semantic-structure.(iii), it follows that $\Ga\models\psi$.
+For, suppose $\Ga\models\ph_i$, for $i=1,\ldots,n$.
+Then, by repeated applications of @thm-semantic-structure.(iii), it follows that $\Ga\models\psi$.
 
 Hence, to establish the soundness of a proof system $\mathbf{D}$ it suffices to show:
 
@@ -710,7 +877,10 @@ This simple strategy for establishing soundness is available because the idea of
 The idea of validity, by contrast, is not inductive.
 The valid arguments are not built up recursively, but are rather defined, in negative existential terms, as those arguments which lack a semantic counterexample.
 As such, there is no obvious way to establish the completeness of a proof system by the method of induction.
-As we shall see in upcoming chapters, completeness results require a defter touch.
+As a consequence, completeness results require a defter touch.[^Godel]
+
+[^Godel]: The existence of a complete proof system for first-order quantificational logic was established by Kurt Gödel in his doctoral dissertation of 1929.
+Gödel's completeness theorem is often regarded as the first foundational result in mathematical logic.
 
 :::{#exr-relative-soundness-completeness .exercise}
 {{< include /exercises/relative-soundness-completeness.qmd >}}

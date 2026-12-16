@@ -21,8 +21,6 @@ In this appendix, we introduce, in cursory fashion, a small part of this standar
 
 In addition to the letters of the English alphabet, the use of Greek letters to represent mathematical entities has been a common practice throughout much of the history of mathematics.[^greek-alphabet] The 24 letters of the Greek alphabet are given in @tbl-greek-alphabet below.
 The letters that appear most often in this text have been highlighted in red.
-It will be helpful to memorize at least the highlighted letters along with their pronunciations, so that you can easily give voice to the text as you read through the notes.
-You should also practice writing these letters so that you can include them in your own written work.
 
 [^greek-alphabet]:The 19th c. polymath Charles Babbage once complained: "The use of Greek letters in algebraic calculation, which has found wide acceptance among recent mathematicians, cannot in itself encumber the operations in the least.
 But the uncouthness of the Greek language, which is in part revealed in the shape of its alphabetic characters, gives to algebraic expressions a certain mystic appearance" (@Babbage1830-dv, p. 395)
@@ -47,7 +45,7 @@ The Greek alphabet, with commonly used letters highlighted in red, and the stand
 :::
 
 <div style="width:200px; height:100px; margin-left:auto; margin-right:auto; display:flex; justify-content:center; align-items:center;"> <audio controls>
-    <source src="../../../static/audio/The Greek Alphabet (American English Pronunciation).mp3" type="audio/mpeg">
+    <source src="/static/audio/The Greek Alphabet (American English Pronunciation).mp3" type="audio/mpeg">
     Your browser does not support the audio element.
 </audio> </div>
 
@@ -55,8 +53,12 @@ While the decision as to which Greek letter to use to represent a mathematical o
 One such convention worth noting is that the capital/lowercase distinction is often utilized to mark a distinction between collections of objects and their individual members.
 Thus, if a capital letter such as $\Ga$ is used to denote a set of objects, the members of that set will often be denoted by lowercase letters such as $\ph$, $\psi$, and $\chi$.[^phi-chi-psi]
 
-[^phi-chi-psi]: In logic and mathematics, it is much more common to find the letters $\ph$, $\psi$, $\chi$ listed in the order here given than in their proper Greek alphabetic order, and, in this course, we submit to this convention.
-It must be acknowledged, however, that apart from the fact that when pronounced in this unalphabetic order the three-letter sequence has a pleasant, memorable rhythm, there is no good reason to do so.
+[^phi-chi-psi]: In logic and mathematics, it is much more common to find the letters $\ph$, $\psi$, $\chi$ listed in the order here given than in their proper Greek alphabetic order.
+In this course, we yield to this convention, however, it must be admitted that, apart from the fact that when pronounced in this unalphabetic order the three-letter sequence has a pleasant, memorable rhythm, there is no good reason for our doing so.
+
+::: {#exr-greek}
+{{< include /exercises/greek.qmd >}}
+:::
 
 ## Iff {#sec-general-notation-iff}
 
@@ -137,8 +139,8 @@ He then goes on to state that a two-place relation is a set of ordered pairs. 'F
 In this course, we deliberately avoid this set-centric approach.
 For one, it gives to the student the misleading impression that ordinary mathematical reasoning somehow lacks the rigor and precision needed to support genuine proof.
 Not only is this claim false, but it has the harmful pedagogical effect of leaving students somewhat at a loss as to which claims require proof and which do not.
-Such confusion, in turn, may lead them to question the validity of what is clearly a correct piece of mathematics until it has been shorn of its metaphysical excrecences by translating it into the language of sets.
-Except at the extreme fringes, such translations shed little light on questions of mathematical validity, and, for students who are new to the subject, they are only apt to confuse.
+Such confusion, in turn, may lead them to question the validity of what is clearly a correct piece of mathematics until it has been shorn of its metaphysical excrescences by translating it into the language of sets.
+Except at the extreme fringes, such translations shed little light on questions of argumentative validity, and, for students who are new to the subject, they are only apt to confuse.
 In this course, we will therefore take it for granted that ordinary mathematics, with its surplus of entities, requires no deeper set-theoretic justification.
 Functions, sequences, numbers, and just about any other item one might have encountered in a mathematics class, will all be treated on a par as first-class entities that can be freely introduced and utilized in mathematical proofs.
 
@@ -200,7 +202,7 @@ $$
     \{2n+1: 0\leq n\leq 4\}
 $$
 
-Note that there is nothing to prevent a set from having other sets among its members---nor is there anything wrong with a set of sets of sets, or a set of sets of sets of sets, etc.
+Note that there is nothing to prevent a set from having other sets among its members---nor is there anything wrong with a set of sets of sets, or a set of sets of sets of sets, etc.^[@exr-russell below describes Russell's famous paradox, revealing the inconsistency of the formalization of naive set theory given by @Frege1893-ld in his _Grundgesetze der Arithmetik_. In that work, Frege assumed that any property whatsoever---including the property of not being a member of itself---could be used in the formation of a well-defined set. For a detailed discussion of the various approaches adopted by modern formalizations of set theory to avoid Russell's paradox, see @Fraenkel1973-tk.]
 
 ::: {#exr-russell}
 {{< include /exercises/russell.qmd >}}
@@ -273,6 +275,10 @@ The Venn diagrams in @fig-set-operations can help to visualize the effect of per
 Venn diagrams illustrating the set-theoretic operations of union, intersection, relative complement, and complement.
 :::
 
+::: {#exr-venn-diagrams}
+{{< include /exercises/venn-diagrams.qmd >}}
+:::
+
 ::: {#exr-set-facts}
 {{< include /exercises/set-facts.qmd >}}
 :::
@@ -308,7 +314,10 @@ The two defining characteristics of the empty set are as follows:
 \noindent Note that from the first condition, it follows that, for any set $X$, $\emptyset\subset X$.
 To see this, let $P$ be the property possessed by all and only those $x$ such that $x\in X$.
 From the second condition it follows that no object is a member of $\emptyset$.
-To see this, consider any object $a$, and let $P$ be the property possessed by all and only those $x$ such that $x=a$.
+To see this, consider any object $a$, and let $P$ be the property possessed by all and only those $x$ such that $x=a$.[^important]
+
+[^important]: While brief, this last section is important.
+Please re-read it a time or two.
 
 ::: {#exr-power-set}
 {{< include /exercises/power-set.qmd >}}
