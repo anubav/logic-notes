@@ -16,11 +16,11 @@ Alternatively, you can render the notes and open the resulting static site using
 ```
 quarto render && open _book/index.html
 ```
-The resulting site contains a complete and up-to-date version of the course notes. The notes can be navigated using the global and local content listings appearing in the left and right sidebars, respectively.  
+The resulting site contains a complete and up-to-date version of the course notes. The notes can be navigated using the global and local content listings appearing in the left and right sidebars.  
 
 ### Solutions to Exercises
 
-While the course notes includes several numbered exercises, solutions to these exercises are not included in this repository. A partial collection of solutions to selected exercises exists in a separate, private repository (primarily for the benefit of course instructors and students engaged in self-study). To request the repo url and access to this repository, please contact the [course administrators](mailto:anubav@uchicago.edu). Once access to this repository has been granted, solutions can be rendered by cloning the repo into the logic-notes directory and rendering the notes using the instructor render-profile:
+While the course notes includes several numbered exercises, solutions to these exercises are not included in this repository. For the benefit of course instructors and students engages in self-study, a partial collection of solutions  exists in a separate, private repository. To request access to the solutions repository, please contact the [course administrators](mailto:anubav@uchicago.edu). Once access has been granted, solutions can be rendered by cloning the solutions repo into the logic-notes directory and rendering the notes using the instructor render-profile:
 
 ``` 
 cd logic-notes
@@ -34,15 +34,130 @@ Or:
 quarto preview --profile instructor && open _book/index.html
 ```
 
-The resulting site will include an additional appendix titled 'Solutions to Selected Exercises', where the solutions can be found.
+The resulting site will include an additional appendix titled 'Solutions to Selected Exercises'.
 
 ## Editing
 
+It is our hope that these course notes will undergo continual improvement through an ongoing collaborative process of revision. We therefore encourage all users to make any corrections, edits, or updates to the notes that improve the content of the material. For quality control, pull requests into the main branch must be approved by course administrators or other authorized users and a pull request will fail a CI check if any tracked file is not correctly formatted. 
+
+It is strongly recommended that all editors use the [Visual Studio Code](https://code.visualstudio.com) editor and that edits be made in accordance with the following workflow:
+
+> **Note:** The following steps assume familiarity with basic git commands. If you're new to git and source control, see [GitHub's quickstart guide](https://docs.github.com/en/get-started/quickstart).
+
+### One-Time Initial Setup
+
+1. Install the [coursecraft](https://github.com/anubav/coursecraft) cli, which includes auto-formatting and validation tools:
+  ```
+  pip install git+https://github.com/anubav/coursecraft.git
+  ```
+  
+2. In VS Code, install the [Run on Save](https://marketplace.visualstudio.com/items?itemName=emeraldwalk.RunOnSave) extension. When you save a `.qmd` file, it will automatically be reformatted with semantic line breaks (one sentence per line) to ensure clean git diffs.
+
+3. Fork the [logic-notes](https://github.com/anubav/logic-notes) repo by clicking the fork button on the top-right corner of the repository's page. This will create your own personal copy of the repo under your GitHub account. Clone the forked repo:
+  ```
+  git clone https://github.com/<your-username>/logic-notes.git
+  cd logic-notes
+  ```
+
+4. Install the pre-commit framework to halt commits that fail formatting validation:
+  ```
+  pip install pre-commit
+  pre-commit install
+  ```
+
+### Make Edits
+
+5. Open the notes directory in the forked repo in VS Code and edit the files in accordance with the [editing conventions](#editing-conventions) outlined below.
+  ```
+  code .
+  ```
+
+6. Periodically, commit and push changes to the fork, either using the [built-in source control support in VS Code](https://code.visualstudio.com/docs/sourcecontrol/quickstart), or manually using the git cli:
+  ```
+  git add -A
+  git commit -m "<brief description of changes made>"
+  git push
+  ```
+
+### Pull Request 
+
+7. Once all changes have been made to the fork, create a pull request by visiting the forked repo page on GitHub and clicking "Compare & pull request". This opens a pull request against the upstream [logic-notes](https://github.com/anubav/logic-notes) repo on the main branch. The pull request will get reviewed and either approved or rejected by the course administrators. 
+
+
+## Editing Conventions
+
+### File Structure
+
+Files in the logic-notes repo should be organized according to the following directory structure:
+
 ```
-git clone <this repo>
-cd logic-notes
-quarto preview
+chapters/                               
+├── 01-<chapter-01-name>.qmd
+├── 02-<chapter-02-name>.qmd
+.
+.   (one .qmd file per chapter)
+.
+appendices/
+├── A-<appendix-A-name>.qmd
+└── B-<appendix-B-name>.qmd
+.
+.   (one .qmd file per appendix)
+.
+exercises/
+├── <first-exercise-name>.qmd
+└── <second-exercise-name>.qmd
+.
+.   (one .qmd file per exercise - flat, not separated by chapter)
+.
+inserts/
+├── <insert-01-name>/
+│   ├── <insert-01-name>-<part-01-name>.qmd
+│   └── <insert-01-name>-<part-02-name>.qmd
+│   .
+│   .   (one .qmd file per insert part)
+│   .
+├── <insert-02-name>/
+│   ├── <insert-02-name>-<part-01-name>.qmd
+│   └── <insert-02-name>-<part-02-name>.qmd
+│   .
+│   .   (one .qmd file per insert part)
+│   .
+.
+.   (one folder per insert - flat, not separated by chapter)
+.
+static/
+├── audio/
+│   ├── <audio-file-01>.mp3
+│   └── <audio-file-02>.mp4
+│   .
+│   .   (flat, not separated by chapter)
+│   .
+├── images/
+│   ├── <img-file-01>.png
+│   └── <img-file-02>.svg
+│   .
+│   .   (flat, not separated by chapter)
+assets/         (styles, macros, fonts, header includes) *DO NOT EDIT*
+_extensions/    (vendored Quarto extensions, e.g., formula) *DO NOT EDIT*
+coursecraft.yml (portability manifest, see coursecraft documentation) *DO NOT EDIT*
+      
 ```
+
+
+```
+chapters/       one .qmd file per chapter
+appendices/     one .qmd file per appendix
+exercises/      one .qmd file per exercise (flat - not separated by chapter)
+inserts/        shared worked-example fragments
+static/         images, audio
+solutions/      gitignored -- private repo clones in here
+assets/         styles, macros, fonts, header includes
+_extensions/    vendored Quarto extensions (lproof)
+coursecraft.yml portability manifest -- see the coursecraft docs
+```
+
+
+
 
 That's it -- `quarto preview` renders everything in this repo (all
 chapters and appendices), no profile needed. The instructor profile
